@@ -1,0 +1,3 @@
+2026-02-01 17:51:40,698 INFO Starting run runs/20260201_145140__stage1__openai_gpt-4o__strict_json
+2026-02-01 17:54:31,657 INFO Processed 50 records
+2026-02-01 17:54:31,665 INFO Run complete

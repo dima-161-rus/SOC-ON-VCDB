@@ -1,0 +1,16 @@
+{
+  "count": 50,
+  "rouge_l_exec": 0.2519333037243745,
+  "rouge_l_full": 0.13954861120429474,
+  "schema_ok": 1.0,
+  "missing_sections_count": 0.0,
+  "timeline_items_count": 1.32,
+  "recommendations_count": 4.86,
+  "response_chars": 1582.12,
+  "unknown_iocs": 0.08,
+  "unknown_actions": 0.2,
+  "run_name": "stage1__openai/gpt-4o__baseline_md",
+  "model": "openai/gpt-4o",
+  "prompt": "baseline_md",
+  "records": 50
+}

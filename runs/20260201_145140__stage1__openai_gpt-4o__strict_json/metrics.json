@@ -1,0 +1,16 @@
+{
+  "count": 50,
+  "rouge_l_exec": 0.321578974084766,
+  "rouge_l_full": 0.1462262229235478,
+  "schema_ok": 1.0,
+  "missing_sections_count": 0.0,
+  "timeline_items_count": 1.98,
+  "recommendations_count": 4.54,
+  "response_chars": 1354.12,
+  "unknown_iocs": 0.02,
+  "unknown_actions": 0.14,
+  "run_name": "stage1__openai/gpt-4o__strict_json",
+  "model": "openai/gpt-4o",
+  "prompt": "strict_json",
+  "records": 50
+}

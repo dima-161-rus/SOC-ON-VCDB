@@ -1,0 +1,20 @@
+providers:
+  vsellm:
+    base_url: https://api.vsellm.ru/v1
+    api_key_env: VSELLM_API_KEY
+    timeout: 60
+    retries: 2
+    backoff: 1.5
+model:
+  name: openai/gpt-4o
+  provider: vsellm
+prompt:
+  name: baseline_md
+  template: report_md.j2
+  format: markdown
+generation:
+  temperature: 0.2
+  max_tokens: 800
+run:
+  name: stage1
+  max_samples: 5

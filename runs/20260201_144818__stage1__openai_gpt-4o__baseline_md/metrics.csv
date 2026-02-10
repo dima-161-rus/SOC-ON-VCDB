@@ -1,0 +1,2 @@
+count,rouge_l_exec,rouge_l_full,schema_ok,missing_sections_count,timeline_items_count,recommendations_count,response_chars,unknown_iocs,unknown_actions,run_name,model,prompt,records
+50,0.2519333037243745,0.13954861120429474,1.0,0.0,1.32,4.86,1582.12,0.08,0.2,stage1__openai/gpt-4o__baseline_md,openai/gpt-4o,baseline_md,50
